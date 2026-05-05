@@ -1,0 +1,1 @@
+This is my first machine learning project model based off on an ecommerce company that sells clothing. The company is trying to decide whether to focus their efforts on their mobile app experience or their website
